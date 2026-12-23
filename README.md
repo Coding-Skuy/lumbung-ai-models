@@ -1,5 +1,7 @@
 # lumbung-ai-models
 
+> **Core bisnis Lumbung:** Lumbung mengumpulkan hasil panen petani, menyortirnya, lalu mendistribusikannya. [Selengkapnya](https://github.com/Coding-Skuy/Lumbung-TownHall/blob/main/platform/versions/v1.0.1/BRD/00-ikhtisar.md).
+
 Model AI Lumbung untuk hortikultura: prediksi susut dan prediksi harga.
 
 ## Ruang Lingkup
